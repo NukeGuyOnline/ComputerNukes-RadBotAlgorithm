@@ -173,7 +173,8 @@ def main():
 
     start_time = time.perf_counter()
 
-    grid, start_position, radiation_nodes = read_map("map5.txt")
+    filename = input("What map would you like to read from?  ")
+    grid, start_position, radiation_nodes = read_map(filename)
 
     print("Map successfully loaded!")
     print("Starting position:", start_position)
