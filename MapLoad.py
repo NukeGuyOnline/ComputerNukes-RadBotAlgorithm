@@ -102,7 +102,7 @@ def main():
     g = Grid(bound_x,bound_y)
     radMatrix, obstMatrix, radAmount, obstAmount = mapset(g)
 
-    print(f"\nYou are creating a {bound_x} by {bound_y} grid with {radAmount} radioactive nodes and {obstAmount} Obsticals")
+    print(f"\nYou are creating a {bound_x} by {bound_y} grid with {radAmount} radioactive nodes and {obstAmount} Obstacles")
     print("\nPre-computing Map Matrix....")
 
     # Pre-map all object positions into a dictionary for O(1) lookup
@@ -113,7 +113,7 @@ def main():
         grid_map[o.position.get_position()] = " [X] "
 
     print("Writing to file....")
-    with open("map2.txt", "w") as file:
+    with open("map100.txt", "w") as file:
         for j in range(bound_y):
             row_output = []
             for i in range(bound_x):
